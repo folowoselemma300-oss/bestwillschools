@@ -1,0 +1,145 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrightFuture School</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <img src="bestwill.jpeg.jpg" style="border-radius:8px">
+        <div>
+          <h1> First Bestwill Private School</h1>
+          <div style="font-size:14px;color:rgba(255,255,255,0.9)">From Nursery to Secondary</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#enroll">Enroll</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#portal">Portal</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="info">
+        <h2>Welcome to First Bestwill Private School </h2>
+        <p>We provide quality education across Nursery, Creche, Kindergarten, Primary and Secondary levels with a focus on holistic development.</p>
+        <div class="levels">
+          <div class="level">Creche</div>
+          <div class="level">Nursery</div>
+          <div class="level">Kindergarten</div>
+          <div class="level">Primary</div>
+          <div class="level">Secondary</div>
+        </div>
+      </div>
+
+      <aside class="cta">
+        <h3>Quick links</h3>
+        <div style="margin-top:8px" class="login-links">
+          <a class="btn btn-primary" href="student login.html">Student Login</a>
+          <a class="btn" style="background:#f3f4f6;color:#111" href="#staff-login">Staff Login</a>
+        </div>
+        <div style="margin-top:12px">
+          <a class="btn btn-muted" href="#payments">Payments</a>
+          <a class="btn" href="#donate">Donate</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="portal" class="grid">
+      <div class="card">
+        <h4>Latest from the School Portal</h4>
+        <ul>
+          <li>Term 1 exams start: Sept 1</li>
+          <li>School sports day: Oct 14</li>
+          <li>Parent-teacher meeting: Nov 3</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h4>School Calendar</h4>
+        <p id="calendar">View our full academic calendar and events. (Download PDF or view online)</p>
+      </div>
+
+      <div class="card" id="enroll">
+        <h4>Enroll Your Children</h4>
+        <p>Please fill the enrollment form to register your child.</p>
+        <a class="btn btn-primary" href="https://forms.gle/PUT-YOUR-GOOGLE-FORM-LINK-HERE" target="_blank">Open Enrollment Form</a>
+      </div>
+
+      <div class="card">
+        <h4>Students Awards</h4>
+        <p>Celebrating excellence: academic, sports and arts awards winners will be announced at the end of term.</p>
+      </div>
+
+      <div class="card">
+        <h4>School Parties Gallery</h4>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=500&q=60" alt="party1">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=500&q=60" alt="party2">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=500&q=60" alt="party3">
+        </div>
+      </div>
+
+      <div class="card" id="payments">
+        <h4>Payments</h4>
+        <p>Pay school fees securely via our partnered payment gateway.</p>
+        <a class="btn" href="#" onclick="alert('Payment gateway not configured in this demo')">Pay Now</a>
+
+
+        
+      </div>
+
+
+
+
+
+<div class="card" id="donate">
+        <h4>Donation & Support</h4>
+        <p>Support scholarships and facility upgrades. Your donation makes a difference.</p>
+        <a class="btn btn-primary" href="#" onclick="alert('Donation link not configured in this demo')">Donate</a>
+      </div>
+
+      <div class="card" id="awards">
+        <h4>Students Awards</h4>
+        <p>Top performers and recognition programs.</p>
+      </div>
+    </section>
+
+    <section class="card" id="contact" style="margin-top:20px">
+      <h3>Contact Us</h3>
+      <p>Connect with us on social platforms and messaging apps.</p>
+      <div class="socials">
+        <a href="https://facebook.com/your-school-page" target="_blank">Facebook</a>
+        <a href="https://wa.me/15551234567" target="_blank">WhatsApp</a>
+        <a href="https://www.youtube.com/channel/YOURCHANNELID" target="_blank">YouTube</a>
+      </div>
+      <div style="margin-top:12px">
+        <strong>Address:</strong> 62, Adeyemi Adeoye Street, Ogijo , Ogun State<br>
+        <strong>Phone:</strong> +234 (0)8065573250 or +234(0) 8126693295
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div>© <span id="year"></span> First Bestwill Private School  All rights reserved.</div>
+        <div>IN God we Trust </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
